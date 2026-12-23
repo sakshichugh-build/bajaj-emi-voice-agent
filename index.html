@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMI reminder voice agent (student demo)</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.5}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ccc;padding:.4rem;text-align:left}
+</style>
+</head>
+<body>
+<h1>EMI reminder voice agent</h1>
+<p><strong>Student demo with mock data. Not affiliated with or endorsed by Bajaj Finance.</strong></p>
+<p>Press the call button, allow the microphone, and answer as one of these borrowers. The agent speaks first.</p>
+<table>
+<tr><th>Loan ID</th><th>Date of birth</th><th>Case</th></tr>
+<tr><td>LN-300301</td><td>15 July 1990</td><td>EMI due (Sanjay)</td></tr>
+<tr><td>LN-300302</td><td>27 February 1986</td><td>Already paid (Rekha)</td></tr>
+<tr><td>LN-300303</td><td>9 September 1982</td><td>Overdue (Manoj)</td></tr>
+</table>
+<!-- pk_ is a public, domain-restricted widget key. The bn- API key is never used here. -->
+<bolna-widget agent-id="d90d89b4-91c1-4ded-856c-e1c397ce95ff" public-key="pk_5f17788f97726e875bf4610eeb93beb8" variant="pill"></bolna-widget>
+<script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.2.0/dist/bolna-widget.min.js" async></script>
+</body>
+</html>
