@@ -29,13 +29,13 @@ One difference from the map: in this demo the call starts from the web link, not
 5. Developers, Web widget: create a public key limited to your page's domain; put it in `index.html`.
 
 ## Results
-See [TESTLOG.md](TESTLOG.md) (scenarios, latency) and [CALLLOG.md](CALLLOG.md). Decisions: [DECISIONS.md](DECISIONS.md).
+Summary: [ONEPAGER.md](ONEPAGER.md). See [TESTLOG.md](TESTLOG.md) (scenarios, latency) and [CALLLOG.md](CALLLOG.md). Decisions: [DECISIONS.md](DECISIONS.md).
 
 ## Known limits
 - Transfer Call is not verified on a live phone line.
 - Mock data; no SMS is actually sent for the payment link by this project.
 - Identity check is loan ID + date of birth only; a real deployment needs stronger checks.
-- Voice testing is small (two full calls), in a quiet room.
+- Voice testing is small (a handful of calls), in a quiet room.
 - Date rules are hard-coded for 23 Dec 2026.
 
 ## How it was built
