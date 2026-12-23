@@ -12,3 +12,4 @@
 - Accept any spoken date of birth; allowed promise dates listed one by one in the prompt (the model mis-compared 1 January with 4 January).
 - "Backend call" record: tools write to the loan API during the call; Bolna stores transcript, tool calls and recording. No post-call webhook (the case deck asks for none). Summary in CALLLOG.md.
 - Component map: as attached, except calls start from a web-call link, not an outbound campaign.
+- 12:18 call fixes: no payment thanks, hand-in message cleared, hang-up rule tightened. send_payment_link returned 200 by voice.
