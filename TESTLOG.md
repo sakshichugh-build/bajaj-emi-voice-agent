@@ -35,7 +35,7 @@
 | Filler line played in English during a Hindi call | Changed to "Ji, one moment." | Not yet re-tested by voice |
 | 12:18 pay-by-link call: said "Thank you for your payment" with nothing paid | Prompt: payment is complete only when paid through the link; never thank for payment | Chat: PASS. Not re-tested by voice |
 | Same call: stray "connect you with … who speaks English" after a misheard line | Cleared the platform's language hand-in message | Not re-tested by voice |
-| Same call: agent did not hang up | Hang-up rule now names the closing words | Not re-tested by voice |
+| Same call: agent did not hang up | Hang-up rule now names the closing words | Voice: call ended on its own (builder confirmed): PASS |
 
 ## Not tested
 - Transfer Call on a live phone line (Bolna documents it for phone calls).
